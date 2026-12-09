@@ -38,7 +38,7 @@ Use the BOM when multiple RunAPI Java modules are installed:
 
 ```kotlin
 dependencies {
-  implementation(platform("ai.runapi:runapi-bom:0.12.0"))
+  implementation(platform("ai.runapi:runapi-bom:0.12.2"))
   implementation("ai.runapi:runapi-ideogram-v3")
 }
 ```
@@ -51,7 +51,7 @@ Maven BOM:
     <dependency>
       <groupId>ai.runapi</groupId>
       <artifactId>runapi-bom</artifactId>
-      <version>0.12.0</version>
+      <version>0.12.2</version>
       <type>pom</type>
       <scope>import</scope>
     </dependency>
